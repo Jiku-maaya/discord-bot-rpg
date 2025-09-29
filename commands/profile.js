@@ -5,6 +5,7 @@ const Player = require('../schemas/playerSchema');
 module.exports = {
   name: 'profile',
   description: 'Show your RPG profile.',
+  category: 'rpg',
   aliases: [],
 
   // Prefix-based command: .profile
